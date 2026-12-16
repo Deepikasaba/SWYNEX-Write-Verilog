@@ -1,0 +1,4 @@
+Test ID,Test case,Expected,Observed,Result,Evidence
+T01,Normal input,1,1,PASS,03_Simulation_Waveform.png
+T02,Missing/unknown input (X),X,X,PASS,04_Validation_Results.png 
+T03,High-impedance input (Z),X,X,PASS,04_Validation_Results.png 
